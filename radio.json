@@ -5,7 +5,7 @@
     "title": "Hearts Racing",
     "artist": "Night Shift",
     "album": "No Rules Tonight",
-    "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift-hearts-racing-cover.png",
+    "cover": "images/covers/night-shift-hearts-racing-cover.png",
     "audioSrc": "https://www.dropbox.com/scl/fi/rvksbrmd25kl66ot6m7rz/night-shift-hearts-racing-mp3.mp3?rlkey=f1ub15nhbdclmcvag0lzev4v3&raw=1",
     "videos": []
   },
@@ -14,7 +14,7 @@
       "title": "Hearts Racing",
       "artist": "Night Shift",
       "album": "No Rules Tonight",
-      "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift-hearts-racing-cover.png",
+      "cover": "images/covers/night-shift-hearts-racing-cover.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/rvksbrmd25kl66ot6m7rz/night-shift-hearts-racing-mp3.mp3?rlkey=f1ub15nhbdclmcvag0lzev4v3&raw=1",
       "videos": []
     },
@@ -22,7 +22,7 @@
       "title": "Housefire",
       "artist": "Night Shift",
       "album": "No Rules Tonight",
-      "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift-housefire-cover.png",
+      "cover": "images/covers/night-shift-housefire-cover.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/begi3v87qfg2qdotlfw9c/night-shift-housefire-mp3.mp3?rlkey=u9p4rmbuzqcmtfy3moa821co3&raw=1",
       "videos": []
     },
@@ -30,7 +30,7 @@
       "title": "No Rules Tonight",
       "artist": "Night Shift",
       "album": "No Rules Tonight",
-      "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift-no-rules-tonight-cover.png",
+      "cover": "images/covers/night-shift-no-rules-tonight-cover.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/y095y6udugo5czzvwjk9a/night-shift-no-rules-tonight-mp3.mp3?rlkey=jf20t7501lnj4e3ywn1do39ko&raw=1",
       "videos": [
         {
@@ -44,7 +44,7 @@
       "title": "Turn Me Up",
       "artist": "Night Shift",
       "album": "No Rules Tonight",
-      "cover": "https://raw.githubusercontent.com/SteveP999/Night-Shift/main/images/covers/night-shift-turn-me-up-cover.png",
+      "cover": "images/covers/night-shift-turn-me-up-cover.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/ncplflnsdo9cp4o5ldgn3/night-shift-turn-me-up-mp3.mp3?rlkey=1w1zljwrr2y901ti1unhppdnw&raw=1",
       "videos": []
     }

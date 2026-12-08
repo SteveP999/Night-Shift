@@ -2,11 +2,11 @@
   "artist": "Night Shift",
   "latestUrl": "latest.json",
   "featuredTrack": {
-    "title": "Hearts Racing",
+    "title": "Saddle Up",
     "artist": "Night Shift",
     "album": "No Rules Tonight",
-    "cover": "images/covers/night-shift-hearts-racing-cover.png",
-    "audioSrc": "https://www.dropbox.com/scl/fi/rvksbrmd25kl66ot6m7rz/night-shift-hearts-racing-mp3.mp3?rlkey=f1ub15nhbdclmcvag0lzev4v3&raw=1",
+    "cover": "images/covers/night-shift-saddle-up-cover.png",
+    "audioSrc": "https://www.dropbox.com/scl/fi/14pv19b3mj9eywzodj8h3/Night-Shift-Saddle-Up-Refined-Master-mastered.mp3?rlkey=5vl70p4gvh8nkstpa64fjgczd&raw=1",
     "videos": []
   },
   "tracks": [
@@ -14,7 +14,7 @@
       "title": "Hearts Racing",
       "artist": "Night Shift",
       "album": "No Rules Tonight",
-      "cover": "images/covers/night-shift-hearts-racing-cover.png",
+      "cover": "images/covers/rain-soaked-night-shift_-hearts-racing.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/rvksbrmd25kl66ot6m7rz/night-shift-hearts-racing-mp3.mp3?rlkey=f1ub15nhbdclmcvag0lzev4v3&raw=1",
       "videos": []
     },
@@ -22,7 +22,7 @@
       "title": "Housefire",
       "artist": "Night Shift",
       "album": "No Rules Tonight",
-      "cover": "images/covers/night-shift-housefire-cover.png",
+      "cover": "images/covers/housefire_-night-shift-brigade.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/begi3v87qfg2qdotlfw9c/night-shift-housefire-mp3.mp3?rlkey=u9p4rmbuzqcmtfy3moa821co3&raw=1",
       "videos": []
     },
@@ -30,12 +30,12 @@
       "title": "No Rules Tonight",
       "artist": "Night Shift",
       "album": "No Rules Tonight",
-      "cover": "images/covers/night-shift-no-rules-tonight-cover.png",
+      "cover": "images/covers/night-shift_-no-rules-tonight-(6).png",
       "audioSrc": "https://www.dropbox.com/scl/fi/y095y6udugo5czzvwjk9a/night-shift-no-rules-tonight-mp3.mp3?rlkey=jf20t7501lnj4e3ywn1do39ko&raw=1",
       "videos": [
         {
-          "title": "No Rules Tonight",
-          "youtube": "https://youtu.be/8lA1sOPqRCw",
+          "youtube": "https://youtu.be/smE2f1v082g?si=7SWcKOPwJbWJT6d8",
+          "title": "Official Video",
           "order": 1
         }
       ]
@@ -44,7 +44,7 @@
       "title": "Turn Me Up",
       "artist": "Night Shift",
       "album": "No Rules Tonight",
-      "cover": "images/covers/night-shift-turn-me-up-cover.png",
+      "cover": "images/covers/night-shift_-turn-me-up.png",
       "audioSrc": "https://www.dropbox.com/scl/fi/ncplflnsdo9cp4o5ldgn3/night-shift-turn-me-up-mp3.mp3?rlkey=1w1zljwrr2y901ti1unhppdnw&raw=1",
       "videos": []
     }

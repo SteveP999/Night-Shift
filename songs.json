@@ -66,14 +66,19 @@
     "videos": [
       {
         "title": "No Rules Tonight",
-        "youtube": "https://youtu.be/8lA1sOPqRCw",
+        "youtube": "https://youtu.be/smE2f1v082g?si=7SWcKOPwJbWJT6d8",
         "order": 1
       }
     ],
     "includeOnRadio": true,
     "includeOnHomepage": false,
     "explicit": false,
-    "tags": []
+    "tags": [],
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "turn_me_up",

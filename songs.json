@@ -115,13 +115,13 @@
     "albumOrder": 5,
     "albumCover": "images/covers/night-shift-no-rules-tonight-ALBUM-cover.png",
     "type": "single",
-    "isLatest": true,
+    "isLatest": false,
     "cover": "images/covers/night-shift-saddle-up-cover.png",
     "audio": "https://www.dropbox.com/scl/fi/14pv19b3mj9eywzodj8h3/Night-Shift-Saddle-Up-Refined-Master-mastered.mp3?rlkey=5vl70p4gvh8nkstpa64fjgczd&raw=1",
     "audioSrc": "https://www.dropbox.com/scl/fi/14pv19b3mj9eywzodj8h3/Night-Shift-Saddle-Up-Refined-Master-mastered.mp3?rlkey=5vl70p4gvh8nkstpa64fjgczd&raw=1",
     "videos": [],
     "includeOnRadio": false,
-    "includeOnHomepage": true,
+    "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
     "streaming": {
@@ -129,5 +129,26 @@
       "apple": "",
       "youtubeMusic": ""
     }
+  },
+  {
+    "id": "night-shift-all-aboard",
+    "num": "01",
+    "title": "All Aboard!",
+    "artist": "Night Shift",
+    "album": "No Rules Tonight",
+    "trackNumber": 99,
+    "albumOrder": 99,
+    "albumCover": "",
+    "type": "single",
+    "isLatest": true,
+    "cover": "images/covers/night-shift-all-aboard-cover.png",
+    "audio": "https://www.dropbox.com/scl/fi/iv7wintv5g3skt3qjt8dt/Night-Shift-All-Aboard-MP3-Master.mp3?rlkey=qgk8qqnl13txdy7h9d1hacf1x&raw=1",
+    "audioSrc": "https://www.dropbox.com/scl/fi/iv7wintv5g3skt3qjt8dt/Night-Shift-All-Aboard-MP3-Master.mp3?rlkey=qgk8qqnl13txdy7h9d1hacf1x&raw=1",
+    "videos": [],
+    "includeOnRadio": false,
+    "includeOnHomepage": true,
+    "explicit": false,
+    "tags": [],
+    "streaming": {}
   }
 ]

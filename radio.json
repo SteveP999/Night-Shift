@@ -2,11 +2,11 @@
   "artist": "Night Shift",
   "latestUrl": "latest.json",
   "featuredTrack": {
-    "title": "Saddle Up",
+    "title": "T.G.I.F.",
     "artist": "Night Shift",
     "album": "No Rules Tonight",
-    "cover": "images/covers/night-shift-saddle-up-cover.png",
-    "audioSrc": "https://www.dropbox.com/scl/fi/14pv19b3mj9eywzodj8h3/Night-Shift-Saddle-Up-Refined-Master-mastered.mp3?rlkey=5vl70p4gvh8nkstpa64fjgczd&raw=1",
+    "cover": "images/covers/night-shift-t-g-i-f-cover.png",
+    "audioSrc": "https://www.dropbox.com/scl/fi/4izuiqprpzvg5lfe2zw7e/Night-Shift-TGIF-Humanized-Master.mp3?rlkey=qilacj01q0cbddk10ucsvz0ci&raw=1",
     "videos": []
   },
   "tracks": [

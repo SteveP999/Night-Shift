@@ -132,13 +132,13 @@
   },
   {
     "id": "night-shift-all-aboard",
-    "num": "01",
+    "num": "06",
     "title": "All Aboard!",
     "artist": "Night Shift",
     "album": "No Rules Tonight",
-    "trackNumber": 99,
-    "albumOrder": 99,
-    "albumCover": "",
+    "trackNumber": 6,
+    "albumOrder": 6,
+    "albumCover": "images/covers/night-shift-no-rules-tonight-ALBUM-cover.png",
     "type": "single",
     "isLatest": false,
     "cover": "images/covers/night-shift-all-aboard-cover.png",
@@ -149,7 +149,11 @@
     "includeOnHomepage": false,
     "explicit": false,
     "tags": [],
-    "streaming": {}
+    "streaming": {
+      "spotify": "",
+      "apple": "",
+      "youtubeMusic": ""
+    }
   },
   {
     "id": "night-shift-t-g-i-f",
@@ -159,7 +163,7 @@
     "album": "No Rules Tonight",
     "trackNumber": 7,
     "albumOrder": 7,
-    "albumCover": "",
+    "albumCover": "images/covers/night-shift-no-rules-tonight-ALBUM-cover.png",
     "type": "single",
     "isLatest": true,
     "cover": "images/covers/night-shift-t-g-i-f-cover.png",
